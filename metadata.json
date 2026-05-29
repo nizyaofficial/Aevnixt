@@ -1,0 +1,6 @@
+{
+  "name": "Aevnixt Messenger",
+  "description": "A luxury, premium messaging platform with Apple-level design quality, elegant glassmorphic components, local Room database persistence, and adaptive themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
